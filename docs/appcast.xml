@@ -8,6 +8,25 @@
         <description>Auto-update feed for Input Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 0.5.9</title>
+            <pubDate>Thu, 03 Dec 2026 20:15:49 +0000</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>0.5.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>Speech recognition</h2>
+<ul><li>GigaAM v4 replaces GigaAM v3. If you use GigaAM, download the new model once in Settings.</li><li>New on-device model: GigaAM Multilingual v2, with 21 languages and automatic language detection (about 790 MB).</li></ul>
+<h2>Voice Notes</h2>
+<ul><li>Better summaries of long recordings. The summary is now written from the whole transcript instead of retelling short summaries again and again, so details are no longer lost. A long note gets an overview, decisions, action items and open questions, followed by notes for each topic. Use &quot;Update summary&quot; to redo an older note.</li><li>Long transcripts open much faster and no longer freeze the window during playback.</li></ul>
+<h2>Updates</h2>
+<ul><li>The menu and the sidebar show when a new version is ready. &quot;Restart to update&quot; installs it after your dictation or recording finishes.</li><li>&quot;What&#x27;s New&quot; opens the release notes in the app.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/zmtno/inputflow-releases/releases/download/v0.5.9/Input-Flow-0.5.9.dmg"
+                       sparkle:edSignature="OTkd4rVmKBNm692owQ+fK8mrrOHWjaxQtY3GfjhAphGysWQiysaKQMYM7zZH9a0Cke0qINiwOIG00J73uo+zBg=="
+                       length="63808203"
+                       type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.5.8</title>
             <pubDate>Tue, 27 Oct 2026 22:03:00 +0000</pubDate>
             <sparkle:version>28</sparkle:version>
